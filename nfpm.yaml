@@ -1,0 +1,8 @@
+name: jdk16-ark
+arch: amd64
+version: ${SEMVER}
+maintainer: ArkServers.io <support@arkservers.io>
+contents:
+  - src: jdk-16.0.2+7/
+    dst: /usr/local/jdk16
+    type: tree
